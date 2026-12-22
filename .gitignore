@@ -8,3 +8,4 @@ out/
 coverage/
 *.tsbuildinfo
 next-env.d.ts
+AI_NOTES.md
